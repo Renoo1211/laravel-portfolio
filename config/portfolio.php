@@ -46,14 +46,15 @@ return [
             'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
             'period' => ['id' => 'Juli 2026 — Sekarang', 'en' => 'July 2026 — Present'],
             'desc' => [
-                'id' => 'Menangani komplain online dari toko Indomaret se-Indonesia. Untuk EDC, berperan sebagai penghubung: membaca komplain toko di Complaint Online, lalu menginputnya secara manual ke web perbaikan EDC yang dibuat oleh tim IT.',
-                'en' => 'Handling online complaints from Indomaret stores across Indonesia. For EDC, acting as a liaison: reading store complaints in Complaint Online, then manually entering them into the EDC repair web app built by the IT team.',
+                'id' => 'Menangani komplain online dari toko Indomaret se-Indonesia. Untuk EDC, berperan sebagai penghubung: membaca komplain toko di Complaint Online, lalu menginputnya secara manual ke web perbaikan EDC yang dibuat oleh tim IT. Mengidentifikasi, melacak, dan mengeskalasi kendala operasional, serta berkoordinasi dengan departemen internal dan mitra eksternal untuk menyelesaikan kendala transaksi.',
+                'en' => 'Handling online complaints from Indomaret stores across Indonesia. For EDC, acting as a liaison: reading store complaints in Complaint Online, then manually entering them into the EDC repair web app built by the IT team. Identifying, tracking, and escalating operational issues, and coordinating with internal departments and external partners to resolve transaction-related incidents.',
             ],
             'tags' => [
                 'Complaint Online',
                 ['id' => 'Penanganan Komplain', 'en' => 'Complaint Handling'],
                 ['id' => 'Penghubung EDC', 'en' => 'EDC Liaison'],
                 ['id' => 'Input Data', 'en' => 'Data Entry'],
+                ['id' => 'Eskalasi Kendala', 'en' => 'Issue Escalation'],
             ],
         ],
         [
@@ -61,12 +62,14 @@ return [
             'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
             'period' => ['id' => 'November 2022 — Juli 2026', 'en' => 'November 2022 — July 2026'],
             'desc' => [
-                'id' => 'Menangani komplain toko, merekap data EDC serta mengurus pemasangan, penarikan, dan penukaran EDC ke toko. Menyusun laporan bulanan pulsa, PLN, dan payment point.',
-                'en' => 'Handled store complaints, maintained EDC records, and arranged EDC installation, withdrawal, and replacement for stores. Prepared monthly reports on mobile top-up, PLN (electricity), and payment point transactions.',
+                'id' => 'Menangani komplain toko, merekap data EDC serta mengurus pemasangan, penarikan, dan penukaran EDC ke toko. Menyusun laporan transaksi virtual dari 600+ toko Indomaret, termasuk laporan bulanan pulsa, PLN, dan payment point, serta melakukan analisis dan rekonsiliasi data transaksi untuk menjaga akurasi laporan. Memantau layanan pembayaran digital (EDC, QRIS, pulsa, PLN, payment point, e-money, dan produk virtual lainnya), mengeskalasi kendala operasional, dan bekerja sama dengan departemen internal serta mitra eksternal untuk menyelesaikannya.',
+                'en' => 'Handled store complaints, maintained EDC records, and arranged EDC installation, withdrawal, and replacement for stores. Prepared virtual transaction reports covering 600+ Indomaret stores, including monthly mobile top-up, PLN (electricity), and payment point reports, and analyzed and reconciled transaction data to keep reporting accurate. Monitored digital payment services (EDC, QRIS, mobile top-up, PLN, payment point, e-money, and other virtual products), escalated operational issues, and worked with internal departments and external partners to resolve them.',
             ],
             'tags' => [
                 'Excel',
                 'Pivot Table',
+                ['id' => 'Analisis Data', 'en' => 'Data Analysis'],
+                ['id' => 'Rekonsiliasi Data', 'en' => 'Data Reconciliation'],
                 ['id' => 'Laporan Bulanan', 'en' => 'Monthly Reporting'],
                 ['id' => 'Administrasi EDC', 'en' => 'EDC Administration'],
                 ['id' => 'Penanganan Komplain', 'en' => 'Complaint Handling'],
