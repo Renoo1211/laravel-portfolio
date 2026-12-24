@@ -42,7 +42,7 @@ return [
 
     'experience' => [
         [
-            'role' => ['id' => 'Staff Administrasi - Administration Analysis (Kantor Pusat)', 'en' => 'Staff Administrator - Administration Analysis (Head Office)'],
+            'role' => ['id' => 'Analisis Administrasi (Kantor Pusat)', 'en' => 'Administration Analysis (Head Office)'],
             'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
             'period' => ['id' => 'Juli 2026 — Sekarang', 'en' => 'July 2026 — Present'],
             'desc' => [
@@ -58,7 +58,7 @@ return [
             ],
         ],
         [
-            'role' => ['id' => 'Staff Administrasi - Virtual Administrasi (Cabang Tangerang 2)', 'en' => 'Staff Administrator - Virtual Administration (Tangerang 2 Branch)'],
+            'role' => ['id' => 'Virtual Administrasi (Cabang Tangerang 2)', 'en' => 'Virtual Administration (Tangerang 2 Branch)'],
             'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
             'period' => ['id' => 'November 2022 — Juli 2026', 'en' => 'November 2022 — July 2026'],
             'desc' => [
