@@ -30,12 +30,12 @@ return [
     ],
 
     'card' => [
-        'org' => 'STAFF ADMINISTRATOR',
+        'org' => 'ADMINISTRATION ANALYST',
         'status' => 'STATUS',
         'available' => 'Available',
         'location' => 'LOCATION',
         'role' => 'ROLE',
-        'role_value' => 'Staff Administrator',
+        'role_value' => 'Administration Analyst',
     ],
 
     'about' => [

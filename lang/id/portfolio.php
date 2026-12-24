@@ -30,12 +30,12 @@ return [
     ],
 
     'card' => [
-        'org' => 'STAFF ADMINISTRASI',
+        'org' => 'ANALIS ADMINISTRASI',
         'status' => 'STATUS',
         'available' => 'Tersedia',
         'location' => 'LOKASI',
         'role' => 'ROLE',
-        'role_value' => 'Staff Administrasi',
+        'role_value' => 'Analis Administrasi',
     ],
 
     'about' => [
