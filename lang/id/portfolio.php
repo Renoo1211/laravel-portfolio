@@ -20,7 +20,7 @@ return [
         'badge' => 'Terbuka untuk kolaborasi',
         'h1_a' => 'Mengolah data mentah',
         'h1_b' => 'menjadi insight nyata',
-        'desc' => 'Halo, saya <strong>Reno</strong> — mahasiswa Sistem Informasi &amp; staff administrasi di kantor pusat Indomaret yang membangun keahlian di bidang <strong>Data Analytics</strong>, <strong>Business Intelligence</strong>, dan <strong>Workflow Automation</strong>.',
+        'desc' => 'Halo, saya <strong>Reno</strong> — mahasiswa Sistem Informasi &amp; analis administrasi di kantor pusat Indomaret yang membangun keahlian di bidang <strong>Data Analytics</strong>, <strong>Business Intelligence</strong>, dan <strong>Workflow Automation</strong>.',
         'view_projects' => 'Lihat Proyek',
         'contact_me' => 'Hubungi Saya',
         'download_cv' => 'Download CV',
@@ -41,7 +41,7 @@ return [
     'about' => [
         'iam' => 'SAYA',
         'role' => 'Antusias Data',
-        'p1' => 'Sebagai <strong>mahasiswa Sistem Informasi</strong> dan <strong>Staff Administrasi</strong> di kantor pusat Indomaret, saya mengkhususkan diri dalam menerjemahkan data bisnis yang kompleks menjadi insight yang jelas dan dapat ditindaklanjuti.',
+        'p1' => 'Sebagai <strong>mahasiswa Sistem Informasi</strong> dan <strong>Analis Administrasi</strong> di kantor pusat Indomaret, saya mengkhususkan diri dalam menerjemahkan data bisnis yang kompleks menjadi insight yang jelas dan dapat ditindaklanjuti.',
         'p2' => 'Dari mengotomasi laporan yang lambat hingga membangun dashboard BI, saya unggul dalam membuat data bekerja lebih cerdas — menggunakan <strong>Excel, SQL, Python, dan KNIME</strong> untuk mendorong keputusan nyata.',
         'cv' => 'UNDUH CV',
     ],

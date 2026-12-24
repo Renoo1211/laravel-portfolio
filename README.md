@@ -4,7 +4,7 @@
 
 ## Bahasa Indonesia
 
-Website portofolio pribadi Reno, mahasiswa Sistem Informasi dan staff administrasi yang sedang membangun keahlian di bidang data analytics. Isinya profil, keahlian, pengalaman, proyek, sertifikat, dan formulir kontak dalam satu halaman.
+Website portofolio pribadi Reno, mahasiswa Sistem Informasi dan analis administrasi yang sedang membangun keahlian di bidang data analytics. Isinya profil, keahlian, pengalaman, proyek, sertifikat, dan formulir kontak dalam satu halaman.
 
 ### Fitur
 
@@ -63,7 +63,7 @@ php artisan test
 
 ## English
 
-The personal portfolio website of Reno, an Information Systems student and staff administrator building expertise in data analytics. It presents a profile, skills, experience, projects, certificates, and a contact form on a single page.
+The personal portfolio website of Reno, an Information Systems student and administration analyst building expertise in data analytics. It presents a profile, skills, experience, projects, certificates, and a contact form on a single page.
 
 ### Features
 

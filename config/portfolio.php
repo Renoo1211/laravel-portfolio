@@ -42,7 +42,7 @@ return [
 
     'experience' => [
         [
-            'role' => ['id' => 'Analisis Administrasi (Kantor Pusat)', 'en' => 'Administration Analyst (Head Office)'],
+            'role' => ['id' => 'Analis Administrasi (Kantor Pusat)', 'en' => 'Administration Analyst (Head Office)'],
             'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
             'period' => ['id' => 'Juli 2026 — Sekarang', 'en' => 'July 2026 — Present'],
             'desc' => [
