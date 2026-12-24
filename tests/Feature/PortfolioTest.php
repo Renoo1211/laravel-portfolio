@@ -18,7 +18,8 @@ class PortfolioTest extends TestCase
         $this->get('/id')
             ->assertOk()
             ->assertSee('Mengolah data mentah')
-            ->assertSee('Dashboard Transaksi Virtual')
+            ->assertSeeInOrder(['Juli 2026 — Sekarang', 'November 2022 — Juli 2026'])
+            ->assertSee('Penghubung EDC')
             ->assertSee('Selesai')
             ->assertDontSee('Phising');
     }
@@ -28,7 +29,8 @@ class PortfolioTest extends TestCase
         $this->get('/en')
             ->assertOk()
             ->assertSee('Turning raw data')
-            ->assertSee('Virtual Transaction Dashboard')
+            ->assertSeeInOrder(['July 2026 — Present', 'November 2022 — July 2026'])
+            ->assertSee('EDC Liaison')
             ->assertSee('Completed');
     }
 

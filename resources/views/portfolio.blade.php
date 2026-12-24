@@ -264,7 +264,7 @@
               </div>
               <p class="timeline-desc">{{ $t($exp['desc']) }}</p>
               <div class="timeline-tags">
-                @foreach ($exp['tags'] as $tag)<span class="tl-tag">{{ $tag }}</span>@endforeach
+                @foreach ($exp['tags'] as $tag)<span class="tl-tag">{{ $t($tag) }}</span>@endforeach
               </div>
             </div>
           </div>

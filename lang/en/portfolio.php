@@ -20,7 +20,7 @@ return [
         'badge' => 'Available for collaboration',
         'h1_a' => 'Turning raw data',
         'h1_b' => 'into clear insight',
-        'desc' => "Hi, I'm <strong>Reno</strong> — an Information Systems student &amp; administrator building expertise in <strong>Data Analytics</strong>, <strong>Business Intelligence</strong>, and <strong>Workflow Automation</strong>.",
+        'desc' => "Hi, I'm <strong>Reno</strong> — an Information Systems student &amp; staff administrator at Indomaret's head office, building expertise in <strong>Data Analytics</strong>, <strong>Business Intelligence</strong>, and <strong>Workflow Automation</strong>.",
         'view_projects' => 'View Projects',
         'contact_me' => 'Contact Me',
         'download_cv' => 'Download CV',
@@ -41,7 +41,7 @@ return [
     'about' => [
         'iam' => 'I AM',
         'role' => 'Data Enthusiast',
-        'p1' => 'As an <strong>Information Systems student</strong> and <strong>Staff Administrator</strong>, I specialize in translating complex business data into clear, actionable insights.',
+        'p1' => 'As an <strong>Information Systems student</strong> and <strong>Staff Administrator</strong> at Indomaret\'s head office, I specialize in translating complex business data into clear, actionable insights.',
         'p2' => 'From automating slow reports to building BI dashboards, I thrive on making data work smarter — using <strong>Excel, SQL, Python, and KNIME</strong> to drive real decisions.',
         'cv' => 'DOWNLOAD CV',
     ],

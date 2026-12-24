@@ -42,14 +42,35 @@ return [
 
     'experience' => [
         [
-            'role' => ['id' => 'Staff Administrasi - Operasional Pembayaran Digital', 'en' => 'Staff Administrator - Digital Payment Operations'],
+            'role' => ['id' => 'Staff Administrasi - Operasional Pembayaran Digital (Kantor Pusat)', 'en' => 'Staff Administrator - Digital Payment Operations (Head Office)'],
             'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
-            'period' => ['id' => '2022 — Sekarang', 'en' => '2022 — Present'],
+            'period' => ['id' => 'Juli 2026 — Sekarang', 'en' => 'July 2026 — Present'],
             'desc' => [
-                'id' => 'Menangani ratusan komplain operasional harian yang masuk dari toko melalui sistem complaint online, memastikan penyelesaian kasus cepat dan pencatatan yang akurat. Mengolah data transaksi mentah menjadi laporan terstruktur menggunakan VLOOKUP, SUMIF, dan Pivot Table untuk mendukung monitoring operasional harian. Mendiagnosis dan menyelesaikan kendala mesin EDC agar perangkat pembayaran tetap dapat digunakan di seluruh toko Indomaret.',
-                'en' => 'Handled hundreds of daily operational complaints submitted by stores through an online complaint system, ensuring fast resolution and accurate case tracking. Transformed raw transaction data into structured reports using VLOOKUP, SUMIF, and Pivot Tables to support daily operational monitoring. Diagnosed and resolved EDC machine issues to keep payment devices functional across Indomaret stores.',
+                'id' => 'Menangani komplain online dari toko Indomaret se-Indonesia. Untuk EDC, berperan sebagai penghubung: membaca komplain toko di Complaint Online, lalu menginputnya secara manual ke web perbaikan EDC yang dibuat oleh tim IT.',
+                'en' => 'Handling online complaints from Indomaret stores across Indonesia. For EDC, acting as a liaison: reading store complaints in Complaint Online, then manually entering them into the EDC repair web app built by the IT team.',
             ],
-            'tags' => ['Excel', 'VLOOKUP', 'Pivot Table', 'Data Reporting', 'Troubleshooting', 'Case Management'],
+            'tags' => [
+                'Complaint Online',
+                ['id' => 'Penanganan Komplain', 'en' => 'Complaint Handling'],
+                ['id' => 'Penghubung EDC', 'en' => 'EDC Liaison'],
+                ['id' => 'Input Data', 'en' => 'Data Entry'],
+            ],
+        ],
+        [
+            'role' => ['id' => 'Staff Administrasi - Virtual (Cabang Tangerang 2)', 'en' => 'Staff Administrator - Virtual (Tangerang 2 Branch)'],
+            'company' => 'PT. Indomarco Prismatama ( Indomaret Group )',
+            'period' => ['id' => 'November 2022 — Juli 2026', 'en' => 'November 2022 — July 2026'],
+            'desc' => [
+                'id' => 'Menangani komplain toko, merekap data EDC serta mengurus pemasangan, penarikan, dan penukaran EDC ke toko. Menyusun laporan bulanan pulsa, PLN, dan payment point.',
+                'en' => 'Handled store complaints, maintained EDC records, and arranged EDC installation, withdrawal, and replacement for stores. Prepared monthly reports on mobile top-up, PLN (electricity), and payment point transactions.',
+            ],
+            'tags' => [
+                'Excel',
+                'Pivot Table',
+                ['id' => 'Laporan Bulanan', 'en' => 'Monthly Reporting'],
+                ['id' => 'Administrasi EDC', 'en' => 'EDC Administration'],
+                ['id' => 'Penanganan Komplain', 'en' => 'Complaint Handling'],
+            ],
         ],
         [
             'role' => ['id' => 'Mahasiswa Sistem Informasi', 'en' => 'Information Systems Student'],
